@@ -11,7 +11,7 @@ A next-generation C++ language server written from scratch on LLVM/Clang, with t
   categories = { 'LSP' },
 
   source = {
-    id = 'pkg:github/clice-io/clice@v1.1.2026120300',
+    id = 'pkg:github/clice-io/clice@v1.1.2026120403',
     asset = {
       {
         target = 'linux_x64_gnu',
